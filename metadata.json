@@ -1,0 +1,7 @@
+{
+  "name": "Smart WMS Mobile",
+  "description": "A mobile-first Warehouse Management System with AI capabilities, multi-language support, and role-based access control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
